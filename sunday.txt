@@ -27,7 +27,7 @@ youtube:
 summary: 
 songs:
 - Aapathkaalamuna Thana Parnashaalalo
-- 
+- Priyamaina Vaadaa
 - 
 - 
 - 
