@@ -16,7 +16,7 @@
 #   points:       optional short numbered list of key points
 # The numbers 1. 2. 3. in a section title are optional - the app numbers the sections itself.
 
-date: 2026-11-22
+date: 2026-11-29
 series: 
 sermon: 
 subheading:
@@ -26,13 +26,13 @@ image: none
 youtube:
 summary: 
 songs:
-- Sthothram Chellinthumu
-- Devaa Nee Sannidhi
-- Enno Poratamulu
-- Yesu Ane Oka Naamamundhi
-- Jai Jai Yesu Raajaa
-- Sthuthiyinchedaa Nee Naamam
-- Edainaa Emainaa Aadhaaram Neevegaa
-- Deva Naa Yessaya
-- Brathikeda Nee Kosame
-- Aadharinchumayya
+- Aapathkaalamuna Thana Parnashaalalo
+- 
+- 
+- 
+- 
+- 
+-
+- 
+- 
+- 
