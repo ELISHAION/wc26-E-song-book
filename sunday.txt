@@ -27,12 +27,10 @@ youtube:
 summary: 
 songs:
 - Andhaala Thaara
-- Priyamaina Vaadaa
-- Intha Varuku Nannu Nadipithivi
-- Deva Naa Thodai Raavaa
-- Neeve Leka Nene Lenu
-- Junte Thene Kanna Theeyanidi
-- Kaluvari Naadha Ninnu Choodaali
+- Chali Raathiri
+- Yese Janmincheraa
+- Randi Randi Randayo
+- Ninu Nenu Vedhakedhanu
 - 
 - 
 - 
