@@ -63,3 +63,40 @@ html.xm .card:nth-child(even) .art{background:linear-gradient(145deg,#1f8057,#0d
 html.xm .art{color:#fdf1c8;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
 html.xm .nav a.on{background:linear-gradient(160deg,rgba(214,64,58,.28),rgba(30,122,82,.22))}
 html.xm .sc-btn,html.xm .pr-go{box-shadow:0 12px 26px -14px #d6403a}
+
+/* ===== Santa on the banner + notice pop-up ===== */
+.xm-hero{flex-wrap:wrap}
+.xm-lane{position:relative;flex:0 0 100%;height:86px;margin:2px -2px -16px}
+.xm-lane::after{content:"";position:absolute;left:-18px;right:-18px;bottom:-8px;height:26px;background:#fff;opacity:.95;border-radius:60% 60% 0 0/100% 100% 0 0}
+.santa{position:absolute;z-index:2;bottom:12px;left:2%;width:58px;height:70px;padding:0;animation:snw 9s linear infinite alternate;-webkit-tap-highlight-color:transparent}
+@keyframes snw{from{left:2%}to{left:calc(100% - 62px)}}
+.sn-flip{display:block;animation:snf 18s step-end infinite}
+@keyframes snf{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+.sn-bubble{position:absolute;bottom:100%;left:50%;margin-bottom:2px;padding:4px 10px;border-radius:99px;background:#fff;color:#8c1c22;font:700 11px/1.2 var(--sans);white-space:nowrap;transform:translateX(-50%);animation:bub 1.5s ease-in-out infinite}
+.sn-bubble::after{content:"";position:absolute;top:100%;left:50%;margin-left:-4px;border:4px solid transparent;border-top-color:#fff}
+@keyframes bub{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-4px)}}
+.santa.seen .sn-bubble{display:none}
+.sn-body{animation:snb .5s ease-in-out infinite alternate}
+@keyframes snb{from{transform:translateY(0)}to{transform:translateY(-2px)}}
+.sn-leg.la{transform-origin:38px 54px;animation:snl .5s ease-in-out infinite alternate}
+.sn-leg.lb{transform-origin:28px 54px;animation:snl .5s ease-in-out infinite alternate-reverse}
+@keyframes snl{from{transform:rotate(-26deg)}to{transform:rotate(26deg)}}
+.sn-arm{transform-origin:38px 33px;animation:sna .5s ease-in-out infinite alternate-reverse}
+@keyframes sna{from{transform:rotate(-32deg)}to{transform:rotate(32deg)}}
+html.ntc-open{overflow:hidden}
+.ntc{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.62);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);animation:ntcf .25s both}
+@keyframes ntcf{from{opacity:0}}
+.ntc-card{width:100%;max-width:420px;max-height:calc(100dvh - 32px);display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--bd);border-radius:26px;background:var(--bg2);box-shadow:0 30px 80px -20px #000;animation:ntci .5s cubic-bezier(.2,1.25,.3,1) both}
+@keyframes ntci{from{opacity:0;transform:translateY(-46px) scale(.94)}}
+.ntc-h{display:flex;align-items:center;gap:12px;padding:12px 12px 12px 16px;border-bottom:1px solid var(--bd)}
+.ntc-h>div{flex:1;min-width:0}
+.ntc-h b{display:block;font-family:var(--serif);font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ntc-h small{color:var(--mut);font-size:12px}
+.ntc-h button{width:36px;height:36px;border-radius:50%;color:var(--mut);flex:none}
+.ntc-b{font-size:22px;transform-origin:50% 0;animation:ring 1s ease .35s 2}
+@keyframes ring{0%,100%{transform:rotate(0)}20%{transform:rotate(18deg)}40%{transform:rotate(-16deg)}60%{transform:rotate(10deg)}80%{transform:rotate(-6deg)}}
+.ntc-i{overflow:auto;min-height:0;overscroll-behavior:contain}
+.ntc-i img{display:block;width:100%;height:auto}
+.ntc-a{display:flex;justify-content:flex-end;gap:8px;padding:12px 14px calc(12px + env(safe-area-inset-bottom) * 0)}
+.ntc-a button{padding:11px 18px;border:1px solid var(--bd);border-radius:12px;font-size:15px}
+.ntc-a .pri{background:var(--ac);border-color:var(--ac);color:var(--on,#0a0907);font-weight:700}
