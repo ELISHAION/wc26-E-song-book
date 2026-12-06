@@ -16,7 +16,7 @@
 #   points:       optional short numbered list of key points
 # The numbers 1. 2. 3. in a section title are optional - the app numbers the sections itself.
 
-date: 2026-11-29
+date: 2026-12-06
 series: 
 sermon: 
 subheading:
@@ -26,7 +26,7 @@ image: none
 youtube:
 summary: 
 songs:
-- Aapathkaalamuna Thana Parnashaalalo
+- Andhaala Thaara
 - Priyamaina Vaadaa
 - Intha Varuku Nannu Nadipithivi
 - Deva Naa Thodai Raavaa
