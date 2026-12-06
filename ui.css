@@ -1,0 +1,65 @@
+/* ===== Modern UI (always on) + Christmas season theme (Dec 1 - Jan 6, html.xm) ===== */
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+.nav{view-transition-name:nav}.top{view-transition-name:top}#snow{view-transition-name:snow}
+::view-transition-group(nav),::view-transition-group(top),::view-transition-group(snow){animation-duration:0s}
+
+/* header gets a soft shadow once you scroll */
+.top{transition:box-shadow .25s,border-color .25s;border-bottom:1px solid transparent}
+.top.stuck{box-shadow:0 12px 30px -20px #000;border-bottom-color:var(--bd)}
+
+/* greeting: tidy card, music disc and Sign out sit in one row (they were stacking) */
+#greet{margin:12px 0 0;padding:10px 12px 10px 16px;border:1px solid var(--bd);border-radius:18px;background:var(--card)}
+#greet .gb{flex-direction:row;align-items:center;gap:6px}
+#greet #out{padding:8px 12px;border:1px solid var(--bd);border-radius:99px;font-size:12px}
+
+/* compact home banner (replaces the big logo panel) */
+.xm-hero{position:relative;display:flex;align-items:center;gap:14px;margin:16px 0 0;padding:16px 14px 16px 16px;border-radius:24px;overflow:hidden;color:#fbf3df;background:linear-gradient(135deg,#262c29,#151a18);border:1px solid var(--bd)}
+.xm-hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;background:radial-gradient(circle,rgba(255,255,255,.6) 0 1.2px,transparent 1.7px) 0 0/34px 34px,radial-gradient(circle,rgba(255,255,255,.35) 0 1px,transparent 1.5px) 17px 17px/34px 34px}
+.xm-ico{position:relative;flex:none;font-size:34px;line-height:1;animation:sway 3.2s ease-in-out infinite alternate;transform-origin:50% 90%}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.xm-t{position:relative;flex:1;min-width:0}
+.xm-t b{display:block;font:italic 600 clamp(26px,7vw,32px)/1.1 "Cormorant Garamond",var(--serif);color:#fff}
+.xm-t small{display:block;margin-top:4px;color:#f3dc9b;font-size:12.5px;line-height:1.35}
+.xm-hero .vlink{position:relative;flex:none;padding:9px 13px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:13px;letter-spacing:.02em}
+.sb-home{margin-top:14px;max-width:none}
+.vwrap .vin{padding-top:0}
+
+/* quick actions */
+.qa{display:flex;gap:10px;margin:14px 0 0}
+.qa a{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:14px 6px 12px;border:1px solid var(--bd);border-radius:18px;background:var(--card);font-size:13px;line-height:1.25;text-align:center;transition:transform .15s,border-color .2s,background .2s}
+.qa a:hover{border-color:var(--ac)}.qa a:active{transform:scale(.96)}
+.qa span{font-size:24px;line-height:1}
+.qa small{color:var(--mut);font-size:11px}
+
+/* floating glass tab bar on phones with a gold active pill */
+@media(max-width:899px){
+.nav{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;border:1px solid var(--bd);border-radius:26px;background:color-mix(in srgb,var(--bg2) 80%,transparent);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 18px 40px -16px rgba(0,0,0,.85)}
+.nav a{padding:8px 2px;border-radius:20px;transition:background .25s,color .25s,transform .15s}
+.nav a b{transition:transform .25s}
+.nav a.on{background:color-mix(in srgb,var(--ac) 17%,transparent);color:var(--tx)}
+.nav a.on b{transform:translateY(-1px) scale(1.14)}
+.nav a:active{transform:scale(.93)}
+.col{padding-bottom:calc(116px + env(safe-area-inset-bottom))}
+.toast{bottom:calc(104px + env(safe-area-inset-bottom))}
+.bbar{bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+
+/* ================= Christmas season ================= */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+html.xm{--bg:#09110d;--bg2:#0f1c15;--card:rgba(255,238,205,.05);--bd:rgba(232,194,104,.17);--tx:#f8f1e4;--mut:#a8b4a3;--ac:#e8c468;--ac2:#f6e3a6}
+html.xm[data-theme=light]{--bg:#fbf4e6;--bg2:#fffaf0;--card:rgba(120,30,30,.05);--bd:rgba(150,40,40,.18);--tx:#2a1714;--mut:#7a625a;--ac:#9a7424;--ac2:#b8902f}
+html.xm body{background-image:radial-gradient(75vw 48vh at 0% -6%,rgba(214,64,58,.26),transparent),radial-gradient(75vw 52vh at 100% 100%,rgba(30,122,82,.26),transparent)}
+html.xm[data-theme=light] body{background-image:radial-gradient(75vw 48vh at 0% -6%,rgba(214,64,58,.14),transparent),radial-gradient(75vw 52vh at 100% 100%,rgba(30,122,82,.14),transparent)}
+/* string lights under the header */
+html.xm .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;pointer-events:none;background:radial-gradient(circle at 10px 5px,#ff5a52 3.2px,transparent 4.2px) 0 0/60px 10px repeat-x,radial-gradient(circle at 30px 5px,#ffd45a 3.2px,transparent 4.2px) 0 0/60px 10px repeat-x,radial-gradient(circle at 50px 5px,#4ade80 3.2px,transparent 4.2px) 0 0/60px 10px repeat-x;filter:drop-shadow(0 0 4px rgba(255,200,120,.6));animation:twk 2.4s ease-in-out infinite alternate}
+html.xm .top{padding-bottom:14px}
+@keyframes twk{from{opacity:1}to{opacity:.4}}
+html.xm .xm-hero{background:linear-gradient(120deg,#8c1c22 0%,#5b1218 48%,#14513a 100%);border-color:rgba(232,194,104,.4);box-shadow:0 22px 50px -26px #d6403a}
+html.xm .qa a:nth-child(1){background:linear-gradient(160deg,rgba(214,64,58,.2),var(--card))}
+html.xm .qa a:nth-child(3){background:linear-gradient(160deg,rgba(30,122,82,.24),var(--card))}
+html.xm .card:nth-child(odd) .art{background:linear-gradient(145deg,#c8322f,#6d1117)!important}
+html.xm .card:nth-child(even) .art{background:linear-gradient(145deg,#1f8057,#0d3d29)!important}
+html.xm .art{color:#fdf1c8;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+html.xm .nav a.on{background:linear-gradient(160deg,rgba(214,64,58,.28),rgba(30,122,82,.22))}
+html.xm .sc-btn,html.xm .pr-go{box-shadow:0 12px 26px -14px #d6403a}
