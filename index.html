@@ -14,7 +14,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="favicon.png?v=3">
 <link rel="apple-touch-icon" href="icon-192.png?v=3">
-<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('wc26_theme'))||'dark'}catch(e){}setTimeout(function(){var s=document.getElementById("splash");s&&s.remove();document.documentElement.classList.add("ready")},4800);try{sessionStorage.getItem("wc26_splash")&&document.documentElement.classList.add("nosplash")}catch(e){}</script>
+<script>try{var _d=new Date(),_x=_d.getMonth()===11||(_d.getMonth()===0&&_d.getDate()<=6),_o=localStorage.getItem('wc26_xmas');if(_o==='1')_x=true;if(_o==='0')_x=false;if(_x)document.documentElement.classList.add('xm')}catch(e){}try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('wc26_theme'))||'dark'}catch(e){}setTimeout(function(){var s=document.getElementById("splash");s&&s.remove();document.documentElement.classList.add("ready")},4800);try{sessionStorage.getItem("wc26_splash")&&document.documentElement.classList.add("nosplash")}catch(e){}</script>
 <style>
 :root{--bg:#0a0907;--bg2:#14141f;--card:rgba(255,255,255,.06);--bd:rgba(255,255,255,.09);--tx:#f4f3fa;--mut:#9d9bb0;--ac:#a78bfa;--ac2:#f472b6;--r:20px;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--te:"Noto Sans Telugu","Nirmala UI","Gautami",var(--sans)}
 [data-theme=light]{--bg:#f6f5fb;--bg2:#fff;--card:rgba(25,20,60,.05);--bd:rgba(25,20,60,.1);--tx:#16141f;--mut:#6b6980;--ac:#6d4aff;--ac2:#db2777}
@@ -214,81 +214,4 @@ img{max-width:100%}
 .vfoot{display:flex;justify-content:flex-end;margin-top:2px}
 .st{position:relative;display:block;overflow:hidden;margin:20px 0 4px;padding:16px 18px 16px 22px;border:1px solid var(--bd);border-radius:18px;background:var(--card);transition:background .2s}
 .st:hover{background:var(--bd)}
-.st::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:3px;background:linear-gradient(var(--ac2),var(--ac))}
-.st b{display:block;font-family:var(--serif);font-size:20px;line-height:1.25;margin:6px 0 4px}
-.st span{color:var(--ac);font-size:14px}
-#greet .disc{width:44px;height:44px;padding:0;border-radius:50%;display:grid;place-items:center;color:var(--ac);transition:box-shadow .3s,background .3s}
-#greet .disc svg{width:28px;height:28px}
-#greet .disc.on{background:color-mix(in srgb,var(--ac) 16%,transparent);box-shadow:0 0 0 1px var(--ac),0 0 18px -2px var(--ac)}
-#greet .disc.on svg{animation:spin 2.8s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@media(max-width:899px){.nav{gap:0}.nav a{flex:1;min-width:0;padding:6px 2px}}
-/* ===== Sunday Service card ===== */
-.sc{--c-bg:#12303b;--c-cream:#e8d5a8;position:relative;margin:22px 0 4px;padding:24px 20px 20px;border-radius:30px;background:var(--c-bg);color:#fff;font-family:var(--sans);box-shadow:0 24px 60px -30px rgba(0,0,0,.9),0 0 0 1px rgba(232,213,168,.12)}
-.sc-top{display:flex;align-items:center;gap:12px}
-.sc-ico{width:36px;height:36px;color:var(--c-cream);flex:none;display:grid;place-items:center}.sc-ico svg{width:34px;height:34px}
-.sc-kind{font-weight:800;font-size:clamp(19px,5.2vw,25px);letter-spacing:.01em;text-transform:uppercase;line-height:1.1}
-.sc-new{margin-left:auto;padding:6px 14px;border-radius:99px;background:#0b4a2e;color:#1ddc74;font-weight:700;font-size:14px;letter-spacing:.05em}
-.sc-date{margin:20px 0 6px;color:#e2cf9f;font-weight:600;letter-spacing:.02em;font-size:16px}
-.sc-t{margin:0;font-size:clamp(27px,8vw,38px);line-height:1.18;font-weight:800;letter-spacing:-.01em;overflow-wrap:anywhere}
-.sc-i{margin:12px 0 0;color:#c9d6db;font-size:17px;line-height:1.45;overflow-wrap:anywhere}
-.sc-img{position:relative;margin:18px 0 0;border-radius:22px;overflow:hidden;aspect-ratio:16/9;background:#1b3a46}
-.sc-img img{display:block;width:100%;height:100%;object-fit:cover}
-.sc-chip{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);padding:8px 16px;border-radius:99px;background:rgba(18,14,12,.72);color:#fff;font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.sc-mic{display:flex;align-items:center;gap:12px;margin:18px 2px 14px;color:#fff;font-size:18px;text-decoration:none}
-.sc-mic .mic{display:grid;place-items:center;width:28px;height:28px;color:#cfd8dc;flex:none}.sc-mic .mic svg{width:26px;height:26px}
-.sc-mic .go{margin-left:auto;color:var(--c-cream);font-size:20px}
-.sc-mic:hover>span:nth-child(2){text-decoration:underline;text-underline-offset:4px}
-.sc-btn{display:block;width:100%;margin-top:16px;padding:18px 14px;border-radius:20px;border:0;background:linear-gradient(180deg,#eedfb9,#e3cf9e);color:#12303b;font:800 clamp(18px,5vw,21px)/1.2 var(--sans);text-align:center;cursor:pointer;transition:transform .15s,filter .2s}
-.sc-mic+.sc-btn{margin-top:0}
-.sc-btn:hover{filter:brightness(1.04)}.sc-btn:active{transform:scale(.98)}
-/* ===== sermon summary: verses, numbered sections, notes, conclusion ===== */
-.smw{scroll-margin-top:84px}
-.smw>*{margin-top:18px}
-.sm-s p:last-child{margin-bottom:.4em}
-.vs{display:grid;gap:10px}
-.vq{margin:0;padding:14px 16px 14px 18px;border-left:3px solid var(--ac);border-radius:4px 16px 16px 4px;background:var(--card);font-family:var(--serif);font-size:17px;line-height:1.6;overflow-wrap:anywhere}
-.vq b{display:block;margin-bottom:4px;color:var(--ac);font-family:var(--sans);font-size:13px;letter-spacing:.08em}
-.vq span{font-style:italic}
-.sx{overflow:hidden;border:1px solid var(--bd);border-radius:20px;background:var(--card)}
-.sx-h{display:flex;align-items:center;gap:12px;padding:12px 16px;background:linear-gradient(135deg,var(--ac2),var(--ac));color:var(--on,#0a0907)}
-.sx-n{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.18);font:800 15px var(--sans)}
-.sx-h h4{margin:0;font:700 clamp(17px,4.6vw,20px)/1.3 var(--serif);overflow-wrap:anywhere}
-.sx-c{padding:14px 16px 12px}
-.sx-c p{margin:0 0 .8em;font-family:var(--serif);font-size:17px;line-height:1.65;overflow-wrap:anywhere}
-.sx-b{list-style:none;margin:0 0 .6em;padding:0}
-.sx-b li{position:relative;padding:9px 0 9px 30px;border-top:1px solid var(--bd);font-family:var(--serif);font-size:17px;line-height:1.6;overflow-wrap:anywhere}
-.sx-b li:first-child{border-top:0}
-.sx-b li::before{content:"✓";position:absolute;left:0;top:9px;color:var(--ac);font:700 17px var(--sans)}
-.sx-c .vq{margin:.2em 0 .8em}
-.nt{display:flex;gap:10px;margin:.4em 0 .8em;padding:12px 14px;border:1px dashed var(--ac);border-radius:14px;background:color-mix(in srgb,var(--ac) 10%,transparent);font-family:var(--serif);font-size:17px;line-height:1.55;overflow-wrap:anywhere}
-.nt>span:first-child{color:var(--ac)}
-.sx.cl .sx-h{background:linear-gradient(135deg,#1d4c5b,#12303b);color:#e8d5a8}
-.sx.cl .sx-n{background:rgba(232,213,168,.2)}
-.sc-kind{overflow-wrap:anywhere}
-</style>
-<link rel="stylesheet" href="extras.css">
-<link rel="stylesheet" href="bible.css">
-</head>
-<body>
-<div id="splash" role="img" aria-label="TLC Songs Book"><div class="stage"><img class="ch" src="lords-church.png" alt="The Lord's Church"><p class="nm">TLC Songs Book</p><p class="sb2">THE LORD'S CHURCH</p></div></div>
-<div id="prog"></div>
-<nav class="nav" aria-label="Main">
-<a href="#/" data-r="home"><b aria-hidden="true">⌂</b>Home</a>
-<a href="#/search" data-r="search"><b aria-hidden="true">⌕</b>Songs</a>
-<a href="#/sermon" data-r="sermon"><b aria-hidden="true">✝</b>Sermon</a>
-<a href="#/favs" data-r="favs"><b aria-hidden="true">♥</b>Favorites</a>
-<a href="#/bible" data-r="bible"><b aria-hidden="true">✚</b>Bible</a>
-</nav>
-<div class="col">
-<header class="top"><a class="brand" href="#/"><img src="lords-church.png" alt=""><span>TLC SONGS BOOK</span></a>
-<div class="acts"><button class="ib" id="inst" hidden>Install</button><button class="ib" id="share" aria-label="Share this app"><span class="lbl">Share</span><span class="ic" aria-hidden="true">↗</span></button><button class="ib" id="theme" aria-label="Toggle theme">◐</button></div></header>
-<div id="off" role="status" hidden>You're offline · Your lyrics are still available</div>
-<div id="greet" hidden></div>
-<main id="main" tabindex="-1"><div class="grid" style="margin-top:30px"><div class="sk"></div><div class="sk"></div><div class="sk"></div></div></main>
-</div>
-<script src="config.js"></script>
-<script src="app.js" defer></script>
-<script src="extras.js" defer></script>
-</body>
-</html>
+.st::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:3px;background:linear-gradient(var(--ac2),var(-
