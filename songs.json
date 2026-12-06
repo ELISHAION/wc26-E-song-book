@@ -2501,5 +2501,36 @@
       "te": "నిను నేను వెదకెదను నీ ప్రేమను నే కొరెదను.\nఅతిసుందరుడా అద్వితీయుడా అతికాoక్షణియుడా.\nనీవే నీవే నా యేసు దేవా\nనీవే నీవే నా ప్రాణ నాథ.\n\nప్రేమ లేని వారి వలె నేనున్న సమయములో\nశాశ్వతమైన నీప్రేమను నాపై చూపించితివే\nనా ప్రాణము మౌనముగా ఉండక నిన్ను\nకీర్తిoచుచున్నది\nదేవా కీర్తిoచుచున్నది కీర్తిoచుచున్నది\n\nప్రేమాతిసేయముచే మూర్చిల్లుచుంటిని\nయేసయ్యా నాపై నీప్రేమను ద్వజముగా నిలిపితివే\nనా హృదయము నీకొరకై సంతోషంతో\nకనిపెట్టుచున్నది\nదేవా కనిపెట్టుచున్నది కనిపెట్టుచున్నది",
       "rom": "Ninu Nenu Vedhakedhanu\nNinu Nenu Vedhakedhanu Nee Premanu Ne Koredhanu\nAthisundharudaa Adhvitheeyudaa Athikaankshaneeyudaa\n\nNeeve Neeve Naa Yesu Devaa\nNeeve Neeve Naa Praana Naatha\n\nPrema Leni Vaari Vale Nenunna Samayamulo\nShaashwathamaina Nee Premanu Naapai Choopinchithive\nNaa Praanamu Mounamugaa Undaka Ninnu\nKeerthinchuchunnadhi\nDevaa Keerthinchuchunnadhi Keerthinchuchunnadhi\n\nPremaathisheyamuchae Moorchilluchuntini\nYesayyaa Naapai Nee Premanu Dhwajamugaa Nilipithive\nNaa Hrudhayamu Nee Korakai Santhosh hamtho\nKanipettuchunnadhi\nDevaa Kanipettuchunnadhi Kanipettuchunnadhi"
     }
+  },
+  {
+    "id": "velasenule-gaganaana-thurputhaara",
+    "day": 5,
+    "title": "Velasenule Gaganaana Thurputhaara",
+    "artist": "Telugu Worship",
+    "album": "Telugu Worship Songs",
+    "category": "Christmas",
+    "language": "Telugu",
+    "cover": 0,
+    "tags": ["telugu", "worship", "christmas", "birth-of-jesus"],
+    "lyrics": {
+      "te": "వెలసెనులే గగనాన తూర్పుతార – నిశిరేయి జాములో\nకురిసెనులే జగాన ప్రేమధార – రక్షకుడేసు జన్మలో\nక్రిస్మస్ కాంతులే లోకాన వెలిగెనే – ప్రభుయేసు జన్మించగా\nకన్యకు పుట్టెనేడు పరిశుద్ధుడే – దీనులు ధన్యులాయెనే\n\nశుభవార్త దూతలెల్పగా – ఆ గొల్లలే గంతులేసెనే\nలోకాన రక్షణానందమే – పరలోకాన సంగీతమాయెనే\n\n1. తరించిపోయే ఆ తూర్పు జ్ఞానులు – తిరలు దాటి నిను చూడగా\nబంగారు సాంబ్రాణి బోళములర్పించి – నమస్కరించి పూజించిరి\nరారాజే రక్షకుడై మనకోసం జన్మించెనని\n\n2. జగమేలే జయశీలుడేసే – జీవదీపతిగా జనియించెనే\nశరీరధారై పరిశుద్ధుడేసే – పశుశాలలో పవళించెనే\nజయగీతం పాడి – కీర్తించి కొనియాడెదము\n\n3. మా పాపభారం భరియించెనే – మా దుఃఖదోషం తొలగించెనే\nమన్నించి మమ్ము క్షమియించెనే – కరుణించి మాపై కృపచూపునే\nమనసున్న మహారాజై – మా మదిలో ఉదయించెనే",
+      "rom": "Velasenule Gaganaana Thurputhaara - Nishidireyi Jamulo\nKurisenule Jagaana Premadhara - Rakshakudesu Janmalo\nKrismas Kanthule Lokana Veligene - Prabhuyesu Janminchaga\nKanyaku Puttenedu Parishuddude - Dinulu Dhanyulayene\n\nShubavartha Doothadelpaga - Aa Gollale Ganthulesene\nLokana Rakshananandame - Paralokaanaa Sangeethamayene\n\n1. Tharinchipoye Aa Thurpu Gnanulu - Thiralu Daati Ninu Chudaga\nBangaru Sambrani Bolamularpinchi - Namaskarinchi Poojinchiri\nRaaraje Rakshakudai Manakosam Janminchenani\n\n2. Jagalanele Jayashiludese - Jeevadipathiga Janiyinchene\nShariradarai Parishuddudese - Pashushalalona Pavalinchene\nJayageetham Paadi - Kirthinchi Konayadedamu\n\n3. Maa Paapabharam Bariyinchene - Maa Dukha Dosham Tholiginchene\nMannichi Mammu Kshamiyinchene - Karuninchi Maapai Krupachupune\nManasunna Maharajai - Maa Madilo Udayinchene"
+    }
+  },
+  {
+    "id": "peda-vadla-vaari-kanya",
+    "day": 5,
+    "title": "Peda Vadla Vaari Kanya",
+    "artist": "Telugu Worship",
+    "album": "Telugu Worship Songs",
+    "category": "Christmas",
+    "language": "Telugu",
+    "cover": 0,
+    "tags": ["telugu", "worship", "christmas", "mariyamma"],
+    "lyrics": {
+      "te": "పేదవాళ్ల వారి కన్య.. మరియమ్మ..\nప్రేమగల యేసు తల్లి.. మరియమ్మ\nప్రేమగల యేసు తల్లి.\nపేరెళ్లిన దేవ దేవుడే యేసయ్య ప్రేమగల యావతారం (2)\n\n1. బెత్లెహేము పురమందు యేసయ్య\nపేదవాడుగాను బుట్టె యేసయ్య\nపేదవాడుగాను బుట్టె\nకొట్టమందున పశుల శాల యేసయ్య\nతొట్టిలోన ఒదిగి యుండె (2)\n\n2. స్వర్గ ద్వారాలు తెరచిరి యేసయ్య\nస్వర్గ రాజు పుట్టగనే యేసయ్య\nస్వర్గ రాజు పుట్టగనే\nపరుగున దూతలు వచ్చిరి యేసయ్య\nచక్కని పాటలు పాడిరి (2)\n\n3. గొల్ల బోయలు తరలిరి యేసయ్య\nగొప్ప స్వామిని జూచిరి యేసయ్య\nగొప్ప స్వామిని జూచిరి\nకూడి మొక్కిరి చాటిరి యేసయ్య\nగొప్ప దేవుడంచు పాడి (2)\n\n4. బంగారు సాంబ్రాణి బోళం యేసయ్య\nబాగుగా తెచ్చిరి జ్ఞానులు యేసయ్య\nబాగుగా తెచ్చిరి జ్ఞానులు\nబంగారు స్వామి పాదాలు యేసయ్య\nబాగుగా మొక్కి పోయిరి (2)",
+      "rom": "Peda Vadla Vaari Kanya.. Mariyamma..\nPremagala Yesu Thalli.. Mariyamma\nPremagala Yesu Thalli.\nPerellina Deva Devude Yesayya Premagala Yaavatharam (2)\n\n1. Bethlahemu Puramandu Yesayya\nPedavadugaanu Butte Yesayya\nPedavadugaanu Butte\nKottamanduna Pashula Shaala Yesayya\nThottilona Odigi Yunde (2)\n\n2. Swarga Dwaaralu Therachiri Yesayya\nSwarga Raju Puttagane Yesayya\nSwarga Raju Puttagane\nParuguna Doothalu Vachiri Yesayya\nChakkani Paatalu Paadiri (2)\n\n3. Golla Boyulu Tharaliri Yesayya\nGoppa Swamini Juchiri Yesayya\nGoppa Swamini Juchiri\nKoodi Mrokkiri Chaatiri Yesayya\nGoppa Devudanchu Paadi (2)\n\n4. Bangaru Sambrani Bolam Yesayya\nBaguga Thechiri Gnyanul Yesayya\nBaguga Thechiri Gnyanul\nBangaru Swami Paadhalu Yesayya\nBaguga Mrokki Poyiri (2)"
+    }
   }
+  
 ]
