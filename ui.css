@@ -1,0 +1,197 @@
+/* ===== Modern UI (always on) + Christmas season theme (Dec 1 - Jan 6, html.xm) ===== */
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+.nav{view-transition-name:nav}.top{view-transition-name:top}#snow{view-transition-name:snow}
+::view-transition-group(nav),::view-transition-group(top),::view-transition-group(snow){animation-duration:0s}
+
+/* header gets a soft shadow once you scroll */
+.top{transition:box-shadow .25s,border-color .25s;border-bottom:1px solid transparent}
+.top.stuck{box-shadow:0 12px 30px -20px #000;border-bottom-color:var(--bd)}
+
+/* greeting: tidy card, music disc and Sign out sit in one row (they were stacking) */
+#greet{margin:12px 0 0;padding:10px 12px 10px 16px;border:1px solid var(--bd);border-radius:18px;background:var(--card)}
+#greet .gb{flex-direction:row;align-items:center;gap:6px}
+#greet #out{padding:8px 12px;border:1px solid var(--bd);border-radius:99px;font-size:12px}
+
+/* compact home banner (replaces the big logo panel) */
+.xm-hero{position:relative;display:flex;align-items:center;gap:14px;margin:16px 0 0;padding:16px 14px 16px 16px;border-radius:24px;overflow:hidden;color:#fbf3df;background:linear-gradient(135deg,#262c29,#151a18);border:1px solid var(--bd)}
+.xm-hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;background:radial-gradient(circle,rgba(255,255,255,.6) 0 1.2px,transparent 1.7px) 0 0/34px 34px,radial-gradient(circle,rgba(255,255,255,.35) 0 1px,transparent 1.5px) 17px 17px/34px 34px}
+.xm-ico{position:relative;flex:none;font-size:34px;line-height:1;animation:sway 3.2s ease-in-out infinite alternate;transform-origin:50% 90%}
+@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.xm-t{position:relative;flex:1;min-width:0}
+.xm-t b{display:block;font:italic 600 clamp(26px,7vw,32px)/1.1 "Cormorant Garamond",var(--serif);color:#fff}
+.xm-t small{display:block;margin-top:4px;color:#f3dc9b;font-size:12.5px;line-height:1.35}
+.xm-hero .vlink{position:relative;flex:none;padding:9px 13px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:13px;letter-spacing:.02em}
+.sb-home{margin-top:14px;max-width:none}
+.vwrap .vin{padding-top:0}
+
+/* quick actions */
+.qa{display:flex;gap:10px;margin:14px 0 0}
+.qa a{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:14px 6px 12px;border:1px solid var(--bd);border-radius:18px;background:var(--card);font-size:13px;line-height:1.25;text-align:center;transition:transform .15s,border-color .2s,background .2s}
+.qa a:hover{border-color:var(--ac)}.qa a:active{transform:scale(.96)}
+.qa span{font-size:24px;line-height:1}
+.qa small{color:var(--mut);font-size:11px}
+
+/* floating glass tab bar on phones with a gold active pill */
+@media(max-width:899px){
+.nav{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));padding:6px;border:1px solid var(--bd);border-radius:26px;background:color-mix(in srgb,var(--bg2) 80%,transparent);backdrop-filter:blur(18px) saturate(1.5);-webkit-backdrop-filter:blur(18px) saturate(1.5);box-shadow:0 18px 40px -16px rgba(0,0,0,.85)}
+.nav a{padding:8px 2px;border-radius:20px;transition:background .25s,color .25s,transform .15s}
+.nav a b{transition:transform .25s}
+.nav a.on{background:color-mix(in srgb,var(--ac) 17%,transparent);color:var(--tx)}
+.nav a.on b{transform:translateY(-1px) scale(1.14)}
+.nav a:active{transform:scale(.93)}
+.col{padding-bottom:calc(116px + env(safe-area-inset-bottom))}
+.toast{bottom:calc(104px + env(safe-area-inset-bottom))}
+.bbar{bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+
+/* ================= Christmas season ================= */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+html.xm{--bg:#09110d;--bg2:#0f1c15;--card:rgba(255,238,205,.05);--bd:rgba(232,194,104,.17);--tx:#f8f1e4;--mut:#a8b4a3;--ac:#e8c468;--ac2:#f6e3a6}
+html.xm[data-theme=light]{--bg:#fbf4e6;--bg2:#fffaf0;--card:rgba(120,30,30,.05);--bd:rgba(150,40,40,.18);--tx:#2a1714;--mut:#7a625a;--ac:#9a7424;--ac2:#b8902f}
+html.xm body{background-image:radial-gradient(75vw 48vh at 0% -6%,rgba(214,64,58,.26),transparent),radial-gradient(75vw 52vh at 100% 100%,rgba(30,122,82,.26),transparent)}
+html.xm[data-theme=light] body{background-image:radial-gradient(75vw 48vh at 0% -6%,rgba(214,64,58,.14),transparent),radial-gradient(75vw 52vh at 100% 100%,rgba(30,122,82,.14),transparent)}
+/* string lights under the header */
+html.xm .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;pointer-events:none;background:radial-gradient(circle at 10px 5px,#ff5a52 3.2px,transparent 4.2px) 0 0/60px 10px repeat-x,radial-gradient(circle at 30px 5px,#ffd45a 3.2px,transparent 4.2px) 0 0/60px 10px repeat-x,radial-gradient(circle at 50px 5px,#4ade80 3.2px,transparent 4.2px) 0 0/60px 10px repeat-x;filter:drop-shadow(0 0 4px rgba(255,200,120,.6));animation:twk 2.4s ease-in-out infinite alternate}
+html.xm .top{padding-bottom:14px}
+@keyframes twk{from{opacity:1}to{opacity:.4}}
+html.xm .xm-hero{background:linear-gradient(120deg,#8c1c22 0%,#5b1218 48%,#14513a 100%);border-color:rgba(232,194,104,.4);box-shadow:0 22px 50px -26px #d6403a}
+html.xm .qa a:nth-child(1){background:linear-gradient(160deg,rgba(214,64,58,.2),var(--card))}
+html.xm .qa a:nth-child(3){background:linear-gradient(160deg,rgba(30,122,82,.24),var(--card))}
+html.xm .card:nth-child(odd) .art{background:linear-gradient(145deg,#c8322f,#6d1117)!important}
+html.xm .card:nth-child(even) .art{background:linear-gradient(145deg,#1f8057,#0d3d29)!important}
+html.xm .art{color:#fdf1c8;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2)}
+html.xm .nav a.on{background:linear-gradient(160deg,rgba(214,64,58,.28),rgba(30,122,82,.22))}
+html.xm .sc-btn,html.xm .pr-go{box-shadow:0 12px 26px -14px #d6403a}
+
+/* ===== Santa on the banner + notice pop-up ===== */
+.xm-hero{flex-wrap:wrap}
+.xm-lane{position:relative;flex:0 0 100%;height:86px;margin:2px -2px -16px}
+.xm-lane::after{content:"";position:absolute;left:-18px;right:-18px;bottom:-8px;height:26px;background:#fff;opacity:.95;border-radius:60% 60% 0 0/100% 100% 0 0}
+.santa{position:absolute;z-index:2;bottom:12px;left:2%;width:58px;height:70px;padding:0;animation:snw 9s linear infinite alternate;-webkit-tap-highlight-color:transparent}
+@keyframes snw{from{left:2%}to{left:calc(100% - 62px)}}
+.sn-flip{display:block;animation:snf 18s step-end infinite}
+@keyframes snf{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}}
+.sn-bubble{position:absolute;bottom:100%;left:50%;margin-bottom:2px;padding:4px 10px;border-radius:99px;background:#fff;color:#8c1c22;font:700 11px/1.2 var(--sans);white-space:nowrap;transform:translateX(-50%);animation:bub 1.5s ease-in-out infinite}
+.sn-bubble::after{content:"";position:absolute;top:100%;left:50%;margin-left:-4px;border:4px solid transparent;border-top-color:#fff}
+@keyframes bub{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-4px)}}
+.santa.seen .sn-bubble{display:none}
+.sn-body{animation:snb .5s ease-in-out infinite alternate}
+@keyframes snb{from{transform:translateY(0)}to{transform:translateY(-2px)}}
+.sn-leg.la{transform-origin:38px 54px;animation:snl .5s ease-in-out infinite alternate}
+.sn-leg.lb{transform-origin:28px 54px;animation:snl .5s ease-in-out infinite alternate-reverse}
+@keyframes snl{from{transform:rotate(-26deg)}to{transform:rotate(26deg)}}
+.sn-arm{transform-origin:38px 33px;animation:sna .5s ease-in-out infinite alternate-reverse}
+@keyframes sna{from{transform:rotate(-32deg)}to{transform:rotate(32deg)}}
+html.ntc-open{overflow:hidden}
+.ntc{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.62);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);animation:ntcf .25s both}
+@keyframes ntcf{from{opacity:0}}
+.ntc-card{width:100%;max-width:420px;max-height:calc(100dvh - 32px);display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--bd);border-radius:26px;background:var(--bg2);box-shadow:0 30px 80px -20px #000;animation:ntci .5s cubic-bezier(.2,1.25,.3,1) both}
+@keyframes ntci{from{opacity:0;transform:translateY(-46px) scale(.94)}}
+.ntc-h{display:flex;align-items:center;gap:12px;padding:12px 12px 12px 16px;border-bottom:1px solid var(--bd)}
+.ntc-h>div{flex:1;min-width:0}
+.ntc-h b{display:block;font-family:var(--serif);font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ntc-h small{color:var(--mut);font-size:12px}
+.ntc-h button{width:36px;height:36px;border-radius:50%;color:var(--mut);flex:none}
+.ntc-b{font-size:22px;transform-origin:50% 0;animation:ring 1s ease .35s 2}
+@keyframes ring{0%,100%{transform:rotate(0)}20%{transform:rotate(18deg)}40%{transform:rotate(-16deg)}60%{transform:rotate(10deg)}80%{transform:rotate(-6deg)}}
+.ntc-i{overflow:auto;min-height:0;overscroll-behavior:contain}
+.ntc-i img{display:block;width:100%;height:auto}
+.ntc-a{display:flex;justify-content:flex-end;gap:8px;padding:12px 14px calc(12px + env(safe-area-inset-bottom) * 0)}
+.ntc-a button{padding:11px 18px;border:1px solid var(--bd);border-radius:12px;font-size:15px}
+.ntc-a .pri{background:var(--ac);border-color:var(--ac);color:var(--on,#0a0907);font-weight:700}
+
+/* ===== full-width header (no gaps left and right) ===== */
+.col{--pad:20px}
+@media(max-width:480px){.col{--pad:16px}}
+@media(min-width:900px){.col{--pad:48px}}
+.top{margin-left:calc(var(--pad) * -1);margin-right:calc(var(--pad) * -1);padding-left:var(--pad);padding-right:var(--pad)}
+
+/* ===== floating buttons (Prayer, All Songs) ===== */
+.fabs{position:fixed;z-index:25;right:14px;bottom:calc(94px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+@media(min-width:900px){.fabs{right:28px;bottom:28px}}
+.fab{display:flex;align-items:center;justify-content:center;height:54px;min-width:54px;padding:0 15px;border-radius:99px;background:linear-gradient(145deg,var(--ac2),var(--ac));color:#0a0907;font-weight:700;font-size:14px;box-shadow:0 14px 30px -10px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.18);transition:transform .15s}
+.fab:active{transform:scale(.92)}
+.fab>span:first-child{font-size:24px;line-height:1}
+.fab .lb{display:block;max-width:0;overflow:hidden;white-space:nowrap;opacity:0;animation:fabl 5s ease .9s both}
+@keyframes fabl{0%{max-width:0;opacity:0;margin-left:0}10%,78%{max-width:110px;opacity:1;margin-left:8px}100%{max-width:0;opacity:0;margin-left:0}}
+html.xm .fab{color:#fff}
+html.xm .fab-p{background:linear-gradient(145deg,#d6403a,#8c1c22)}
+html.xm .fab-s{background:linear-gradient(145deg,#1f8057,#0d4a30)}
+
+/* ===== verse of the day ===== */
+.vod{position:relative;overflow:hidden;margin:14px 0 0;padding:16px 16px 14px 20px;border:1px solid var(--bd);border-radius:22px;background:linear-gradient(160deg,var(--card),transparent)}
+.vod::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:3px;border-radius:3px;background:linear-gradient(var(--ac2),var(--ac))}
+.vod-h{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.vod-s{color:var(--ac);font-size:12px;font-weight:700;white-space:nowrap}
+.vod-t{margin:10px 0 12px;font-family:var(--te);font-size:clamp(18px,4.8vw,22px);line-height:1.7;overflow-wrap:anywhere}
+.vod-r{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.vod-ref{font-family:var(--serif);font-size:16px;font-weight:700;color:var(--ac)}
+.vod-a{display:flex;gap:8px}
+.vod-a button{padding:8px 12px;border:1px solid var(--bd);border-radius:12px;font-size:13px}
+.vod-a button:hover{border-color:var(--ac)}
+
+/* ===== scripture links + preview ===== */
+.vref{color:var(--ac);font-weight:600;border-bottom:1px dashed currentColor}
+.rs-v{max-height:48vh;overflow:auto;font-family:var(--te);font-size:18px;line-height:1.75}
+.rs-v p{margin:0 0 .6em}
+.rs-v sup{color:var(--ac);font:700 .6em var(--sans);margin-right:.4em}
+.bs-a{flex-wrap:wrap}
+.bvc.ref{animation:refp 1.6s ease 2;border-color:var(--ac)}
+@keyframes refp{0%,100%{box-shadow:0 0 0 0 transparent}50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--ac) 40%,transparent)}}
+.ntc-a{flex-wrap:wrap}
+
+/* ===== reading plans ===== */
+.ring{width:54px;height:54px;flex:none}
+.rg-bg{fill:none;stroke:var(--bd);stroke-width:3}
+.rg-fg{fill:none;stroke:var(--ac);stroke-width:3;stroke-linecap:round;transition:stroke-dasharray .5s}
+.ring text{fill:var(--tx);font:700 8.5px var(--sans)}
+.pl-c{display:flex;align-items:center;gap:14px;margin:0 0 10px;padding:14px 16px;border:1px solid var(--bd);border-radius:20px;background:var(--card);transition:border-color .2s,transform .15s}
+.pl-c:hover{border-color:var(--ac)}.pl-c:active{transform:scale(.98)}
+.pl-c b{display:block;font-family:var(--serif);font-size:19px}
+.pl-c small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.pl-c i{display:block;margin-top:4px;font-style:normal;color:var(--ac);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.pl-top{display:flex;align-items:center;gap:14px;margin:12px 0 4px}
+.pl-top small{color:var(--mut)}
+.pl-day{margin:14px 0 6px;padding:18px 18px 16px;border:1px solid var(--bd);border-radius:22px;background:linear-gradient(160deg,var(--card),transparent)}
+.pl-day.ok{border-color:color-mix(in srgb,#4ade80 50%,var(--bd))}
+.pl-day h3{margin:6px 0 12px;font-family:var(--serif);font-size:26px}
+.pl-rs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pl-r{padding:10px 14px;border:1px solid var(--ac);border-radius:99px;color:var(--ac);font-weight:600;font-size:15px}
+.pl-day .pr-go{width:100%}
+.pl-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px}
+.pl-d{display:grid;place-items:center;height:44px;border:1px solid var(--bd);border-radius:12px;background:var(--card);font-size:14px;color:var(--mut)}
+.pl-d.on{background:var(--ac);border-color:var(--ac);color:var(--on,#0a0907);font-weight:700}
+.pl-d.cur{box-shadow:0 0 0 2px var(--ac)}
+
+/* ===== setlists ===== */
+.set-name{width:100%;margin:12px 0 0;padding:14px 16px;border:1px solid var(--bd);border-radius:16px;background:var(--card);color:var(--tx);font:600 20px var(--serif);outline:0}
+.set-name:focus{border-color:var(--ac)}
+.set-a{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.set-a button{padding:11px 16px;border:1px solid var(--bd);border-radius:12px;font-size:15px}
+.set-a .pri{background:var(--ac);border-color:var(--ac);color:var(--on,#0a0907);font-weight:700}
+.sl-i{display:flex;align-items:center;gap:10px;padding:10px 4px;border-bottom:1px solid var(--bd)}
+.sl-n{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ac);color:var(--on,#0a0907);font:700 13px var(--sans)}
+.sl-t{flex:1;min-width:0}
+.sl-t b{display:block;font-family:var(--te);font-size:17px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sl-t small{color:var(--mut);font-size:13px}
+.sl-c{display:flex;gap:4px;flex:none}
+.sl-c button{width:36px;height:36px;border:1px solid var(--bd);border-radius:10px;font-size:15px}
+.sl-c button:disabled{opacity:.3}
+.sr-i{display:flex;align-items:center;gap:10px;width:100%;padding:11px 8px;border-bottom:1px solid var(--bd);text-align:left}
+.sr-i>span{flex:none;width:26px;color:var(--ac);font-size:18px;text-align:center}
+.sr-i b{font-family:var(--te);font-size:16px;font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sr-i small{color:var(--mut);font-size:12px;flex:none}
+
+/* ===== sermon notes ===== */
+.sn{margin:18px 0 0;padding:14px 14px 12px;border:1px solid var(--bd);border-radius:20px;background:var(--card)}
+.sn-h{display:flex;justify-content:space-between;align-items:center}
+.sn-h b{font-family:var(--serif);font-size:18px;color:var(--ac)}
+.sn-h small{color:var(--mut);font-size:12px}
+.sn textarea{width:100%;min-height:140px;margin:10px 0 8px;padding:12px 14px;border:1px solid var(--bd);border-radius:14px;background:var(--bg2);color:var(--tx);font:inherit;font-size:16px;line-height:1.6;resize:vertical;outline:0}
+.sn textarea:focus{border-color:var(--ac)}
+.sn-a{display:flex;gap:8px;justify-content:flex-end}
+.sn-a button{padding:8px 14px;border:1px solid var(--bd);border-radius:12px;font-size:13px}
+
+/* keep fixed buttons (Prayer / All Songs, Bible action bar) attached to the screen, not to the page */
+main{animation:pg .34s cubic-bezier(.2,.8,.2,1) backwards}
